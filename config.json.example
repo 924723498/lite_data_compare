@@ -1,0 +1,27 @@
+{
+  "postgresql": {
+    "host": "localhost",
+    "port": 5432,
+    "user": "postgres",
+    "password": "your_password",
+    "schema": "T001",
+    "databases": ["db1", "db2"],
+    "schema_mapping": {
+      "db1": "public"
+    },
+    "database_mapping": {
+      "db1": "ods_db"
+    }
+  },
+  "doris": {
+    "host": "localhost",
+    "port": 9030,
+    "user": "root",
+    "password": "your_password"
+  },
+  "result_table": {
+    "database": "lite_data_compare",
+    "table": "data_compare_result"
+  }
+}
+
